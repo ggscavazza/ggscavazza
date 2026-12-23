@@ -63,6 +63,7 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | # | Project | Level | Focus & Architecture | Stack | Status |
 |---|---|---|---|---|---|
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Junior | Commercial invoice calculator (integer cents), tax engine & XSS-safe HTML/PDF | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Completed |
+| 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Mid-Level | Service booking scheduler preventing double-booking (`lockForUpdate`, UTC) | Laravel 11, PostgreSQL, PHPUnit | ✅ Completed |
 
 ---
 
@@ -106,6 +107,7 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
 |---|---|---|---|---|---|
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Júnior | Cálculo de faturas em centavos, impostos e renderizador HTML/PDF seguro | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Concluído |
+| 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Pleno | Agendamento de serviços com prevenção de *double-booking* (`lockForUpdate`) | Laravel 11, PostgreSQL, PHPUnit | ✅ Concluído |
 
 ---
 
