@@ -64,6 +64,7 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 |---|---|---|---|---|---|
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Junior | Commercial invoice calculator (integer cents), tax engine & XSS-safe HTML/PDF | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Completed |
 | 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Mid-Level | Service booking scheduler preventing double-booking (`lockForUpdate`, UTC) | Laravel 11, PostgreSQL, PHPUnit | ✅ Completed |
+| 3 | [`php-helpdesk-sla-api`](https://github.com/ggscavazza/php-helpdesk-sla-api) | Mid-Level | Helpdesk ticketing API with automatic SLA deadlines & `L1`/`L2`/`L3` escalation | CodeIgniter 4, PHP 8.2+, PHPUnit | ✅ Completed |
 
 ---
 
@@ -108,6 +109,7 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 |---|---|---|---|---|---|
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Júnior | Cálculo de faturas em centavos, impostos e renderizador HTML/PDF seguro | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Concluído |
 | 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Pleno | Agendamento de serviços com prevenção de *double-booking* (`lockForUpdate`) | Laravel 11, PostgreSQL, PHPUnit | ✅ Concluído |
+| 3 | [`php-helpdesk-sla-api`](https://github.com/ggscavazza/php-helpdesk-sla-api) | Pleno | Central de tickets com cálculo automático de SLA e escalonamento `L1`/`L2`/`L3` | CodeIgniter 4, PHP 8.2+, PHPUnit | ✅ Concluído |
 
 ---
 
