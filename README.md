@@ -48,6 +48,7 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 |---|---|---|---|---|---|
 | 1 | [`ts-schema-diff-cli`](https://github.com/ggscavazza/ts-schema-diff-cli) | Junior | OpenAPI / JSON Schema breaking-change auditor CLI (CI exit code gate) | TypeScript strict, Node.js, Vitest, GitHub Actions | ✅ Completed |
 | 2 | [`ts-webhook-relay-hub`](https://github.com/ggscavazza/ts-webhook-relay-hub) | Mid-Level | HMAC-SHA256 webhook delivery hub, exponential backoff retries, replay API | NestJS, TypeScript, RabbitMQ, Docker Compose, Vitest | ✅ Completed |
+| 3 | [`ts-collab-whiteboard-pwa`](https://github.com/ggscavazza/ts-collab-whiteboard-pwa) | Mid-Level | Real-time multi-room Canvas whiteboard with stroke history | Express.js, WebSockets, TypeScript, Canvas PWA, Vitest | ✅ Completed |
 
 ---
 
@@ -76,6 +77,7 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 |---|---|---|---|---|---|
 | 1 | [`ts-schema-diff-cli`](https://github.com/ggscavazza/ts-schema-diff-cli) | Júnior | Auditor CLI de breaking changes em JSON Schema / OpenAPI (CI gate) | TypeScript strict, Node.js, Vitest, GitHub Actions | ✅ Concluído |
 | 2 | [`ts-webhook-relay-hub`](https://github.com/ggscavazza/ts-webhook-relay-hub) | Pleno | Hub de entrega de webhooks HMAC-SHA256, retries exponenciais e replay | NestJS, TypeScript, RabbitMQ, Docker Compose, Vitest | ✅ Concluído |
+| 3 | [`ts-collab-whiteboard-pwa`](https://github.com/ggscavazza/ts-collab-whiteboard-pwa) | Pleno | Quadro colaborativo multi-salas em tempo real com histórico | Express.js, WebSockets, TypeScript, Canvas PWA, Vitest | ✅ Concluído |
 
 ---
 
