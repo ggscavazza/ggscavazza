@@ -65,6 +65,8 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Junior | Commercial invoice calculator (integer cents), tax engine & XSS-safe HTML/PDF | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Completed |
 | 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Mid-Level | Service booking scheduler preventing double-booking (`lockForUpdate`, UTC) | Laravel 11, PostgreSQL, PHPUnit | ✅ Completed |
 | 3 | [`php-helpdesk-sla-api`](https://github.com/ggscavazza/php-helpdesk-sla-api) | Mid-Level | Helpdesk ticketing API with automatic SLA deadlines & `L1`/`L2`/`L3` escalation | CodeIgniter 4, PHP 8.2+, PHPUnit | ✅ Completed |
+| 4 | [`php-inventory-ledger-erp`](https://github.com/ggscavazza/php-inventory-ledger-erp) | Senior | Multi-warehouse stock ledger with temporary reservations & oversell guard | Laravel 11, PHP 8.2+, PHPUnit | ✅ Completed |
+| 5 | [`php-contract-workflow-engine`](https://github.com/ggscavazza/php-contract-workflow-engine) | Senior | B2B contract approval state machine & immutable audit trail | Symfony 7, PHP Enums, Messenger, PHPUnit | ✅ Completed |
 
 ---
 
@@ -110,6 +112,8 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Júnior | Cálculo de faturas em centavos, impostos e renderizador HTML/PDF seguro | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Concluído |
 | 2 | [`php-booking-scheduler-api`](https://github.com/ggscavazza/php-booking-scheduler-api) | Pleno | Agendamento de serviços com prevenção de *double-booking* (`lockForUpdate`) | Laravel 11, PostgreSQL, PHPUnit | ✅ Concluído |
 | 3 | [`php-helpdesk-sla-api`](https://github.com/ggscavazza/php-helpdesk-sla-api) | Pleno | Central de tickets com cálculo automático de SLA e escalonamento `L1`/`L2`/`L3` | CodeIgniter 4, PHP 8.2+, PHPUnit | ✅ Concluído |
+| 4 | [`php-inventory-ledger-erp`](https://github.com/ggscavazza/php-inventory-ledger-erp) | Sênior | Estoque multi-armazém com reservas temporárias e proteção anti-oversell | Laravel 11, PHP 8.2+, PHPUnit | ✅ Concluído |
+| 5 | [`php-contract-workflow-engine`](https://github.com/ggscavazza/php-contract-workflow-engine) | Sênior | Motor de aprovação de contratos B2B com máquina de estados e auditoria | Symfony 7, PHP Enums, Messenger, PHPUnit | ✅ Concluído |
 
 ---
 
