@@ -43,6 +43,11 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 4 | [`kotlin-event-processor`](https://github.com/ggscavazza/kotlin-event-processor) | Senior | Hexagonal Architecture, Transactional Outbox, Idempotency, DLQ, MDC | Kotlin, RabbitMQ, PostgreSQL, Testcontainers, Prometheus | ✅ Completed |
 | 5 | [`kotlin-rag-assistant-gateway`](https://github.com/ggscavazza/kotlin-rag-assistant-gateway) | Senior | Applied AI RAG, chunking, SSE `Flow<String>`, rate limit, circuit breaker, Chat PWA | Kotlin, Ktor 3, `pgvector`, React Chat PWA | ✅ Completed |
 
+### TypeScript / Node.js Track
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`ts-schema-diff-cli`](https://github.com/ggscavazza/ts-schema-diff-cli) | Junior | OpenAPI / JSON Schema breaking-change auditor CLI (CI exit code gate) | TypeScript strict, Node.js, Vitest, GitHub Actions | ✅ Completed |
+
 ---
 
 ## <a id="português"></a>🇵🇹/🇧🇷 Português
@@ -64,6 +69,11 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 3 | [`kotlin-async-market-aggregator`](https://github.com/ggscavazza/kotlin-async-market-aggregator) | Pleno | Concorrência estruturada, `Flow` / `StateFlow`, streaming SSE, PWA | Ktor 3, Coroutines, `kotlinx-coroutines-test`, React SSE PWA | ✅ Concluído |
 | 4 | [`kotlin-event-processor`](https://github.com/ggscavazza/kotlin-event-processor) | Sênior | Arquitetura Hexagonal, Transactional Outbox, Idempotência, DLQ, MDC | Kotlin, RabbitMQ, PostgreSQL, Testcontainers, Prometheus | ✅ Concluído |
 | 5 | [`kotlin-rag-assistant-gateway`](https://github.com/ggscavazza/kotlin-rag-assistant-gateway) | Sênior | IA Aplicada (RAG), chunking, SSE `Flow<String>`, rate limit, circuit breaker, Chat PWA | Kotlin, Ktor 3, `pgvector`, React Chat PWA | ✅ Concluído |
+
+### Trilha TypeScript / Node.js
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`ts-schema-diff-cli`](https://github.com/ggscavazza/ts-schema-diff-cli) | Júnior | Auditor CLI de breaking changes em JSON Schema / OpenAPI (CI gate) | TypeScript strict, Node.js, Vitest, GitHub Actions | ✅ Concluído |
 
 ---
 
