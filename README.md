@@ -157,8 +157,8 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 
 ### GitHub Analytics
 
-![Gustavo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ggscavazza&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ggscavazza&layout=compact&theme=tokyonight&hide_border=true)
+![Gustavo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ggscavazza&show_icons=true&theme=tokyonight&hide_border=true&v=20261223b)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ggscavazza&layout=compact&theme=tokyonight&hide_border=true&v=20261223b)
 
 **Contato / Contact:** [LinkedIn](https://www.linkedin.com/in/gustavo-gon%C3%A7alves-scavazza-11822541/) · [ggscavazza.java@gmail.com](mailto:ggscavazza.java@gmail.com) · [ggscavazza.php@gmail.com](mailto:ggscavazza.php@gmail.com) · +351 937 027 122
 
