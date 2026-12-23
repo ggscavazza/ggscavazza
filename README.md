@@ -1,0 +1,79 @@
+<div align="center">
+
+# Gustavo Gonçalves Scavazza
+
+**Co-Founder & CTO @ Fuxi Technology | Tech Lead & Senior Backend / Full Stack Engineer | Applied AI & Distributed Systems**
+
+📍 Porto, Portugal & São Paulo, Brazil · 🇵🇹🇧🇷 Dual Citizenship (Portuguese & Brazilian) · 🌍 Remote / Hybrid
+
+[![English](https://img.shields.io/badge/Lang-English-blue?style=flat-square)](#english)
+[![Português](https://img.shields.io/badge/Idioma-Português-green?style=flat-square)](#português)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Scavazza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-gon%C3%A7alves-scavazza-11822541/)
+[![Email Java/Kotlin](https://img.shields.io/badge/Email-ggscavazza.java%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ggscavazza.java@gmail.com)
+[![Email PHP/Backend](https://img.shields.io/badge/Email-ggscavazza.php%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ggscavazza.php@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B351%20937%20027%20122-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+351937027122)
+
+</div>
+
+---
+
+## <a id="english"></a>🇺🇸 English
+
+### About Me
+Software Architect, Tech Lead, and CTO with **6+ years of experience** designing, building, and scaling critical production systems, REST APIs, asynchronous event-driven pipelines, and cloud architectures. My focus is bridging business strategy with clean, observable, and resilient software engineering—from domain modeling and database optimization to FinOps and Applied AI workflows.
+
+### Career Highlights & Impact
+- **CTO & Co-Founder — Fuxi Technology (2019–Present):** Leading technical strategy, distributed systems architecture, and B2B SaaS engineering. Built an AI-assisted engineering ecosystem using CLI agents, Model Context Protocol (MCP) servers, reusable skills, and deterministic automation pipelines.
+- **Tech Leader — Lys Academy Brasil (2020–2025):** Led full-stack engineering (Go, PHP, Node.js, Vue.js, MySQL) and AWS cloud architecture (ECS, RDS, Lambda). **Reduced monthly AWS infrastructure costs by ~60%** (~US$ 5,000/mo → ~US$ 2,000/mo) through FinOps and architectural optimization, and launched a WhatsApp-integrated Course Builder platform.
+- **Full Stack & Mobile Integrations — LandApp (2025):** Delivered an operational criticality dashboard ("Farol") and real-time mobile/web integrations using PHP (Laravel), Node.js, React, React Native, and Firebase.
+- **1st Place — Hackathon de Nefropatologia 4.0 / MediPredicta (Mar 2026):** Technical lead on an end-to-end Applied AI digital pathology platform connecting automated image processing, Python AI models, and backend services.
+
+### Core Tech Stack
+- **Backend & Architecture:** ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP%20%2F%20Laravel-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+- **Frontend & Mobile:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+- **Data, Cloud & DevOps:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+- **Applied AI & MLOps:** `LLMs` · `MCP (Model Context Protocol)` · `RAG (pgvector)` · `PyTorch` · `TensorFlow` · `Deterministic AI Pipelines`
+
+### Featured Portfolio — Kotlin Engineering Track (Junior → Senior)
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`kotlin-cli-ledger`](https://github.com/ggscavazza/kotlin-cli-ledger) | Junior | Idiomatic Kotlin, Null Safety, `sealed interface`, atomic JSON | Kotlin JVM, `kotlinx.serialization`, JUnit 5, MockK, `ktlint` | ✅ Completed |
+| 2 | [`kotlin-expense-api`](https://github.com/ggscavazza/kotlin-expense-api) | Mid-Level | REST API, JWT + refresh rotation, `@JvmInline value class`, RFC 7807, PWA | Spring Boot 3, Kotlin, PostgreSQL, Flyway, Testcontainers, React PWA | ✅ Completed |
+| 3 | [`kotlin-async-market-aggregator`](https://github.com/ggscavazza/kotlin-async-market-aggregator) | Mid-Level | Structured Concurrency, `Flow` / `StateFlow`, SSE streaming, PWA | Ktor 3, Coroutines, `kotlinx-coroutines-test`, React SSE PWA | ✅ Completed |
+| 4 | [`kotlin-event-processor`](https://github.com/ggscavazza/kotlin-event-processor) | Senior | Hexagonal Architecture, Transactional Outbox, Idempotency, DLQ, MDC | Kotlin, RabbitMQ, PostgreSQL, Testcontainers, Prometheus | ✅ Completed |
+| 5 | [`kotlin-rag-assistant-gateway`](https://github.com/ggscavazza/kotlin-rag-assistant-gateway) | Senior | Applied AI RAG, chunking, SSE `Flow<String>`, rate limit, circuit breaker, Chat PWA | Kotlin, Ktor 3, `pgvector`, React Chat PWA | ✅ Completed |
+
+---
+
+## <a id="português"></a>🇵🇹/🇧🇷 Português
+
+### Sobre Mim
+Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na concepção, construção e evolução de sistemas críticos em produção, APIs REST, pipelines assíncronos orientados a eventos e arquiteturas em nuvem. Meu foco é conectar estratégia de negócio com engenharia de software limpa, observável e resiliente — da modelagem de domínio e otimização de bancos de dados até FinOps e Engenharia Assistida por IA.
+
+### Destaques & Impacto
+- **CTO & Co-Founder — Fuxi Technology (2019–Atual):** Liderança da estratégia técnica, arquitetura de sistemas distribuídos e engenharia de produtos SaaS/B2B. Implementação de ecossistema de Engenharia Assistida por IA com agentes via CLI, servidores MCP, *skills* reutilizáveis e pipelines determinísticos.
+- **Tech Leader — Lys Academy Brasil (2020–2025):** Liderança Full Stack (Go, PHP, Node.js, Vue.js, MySQL) e arquitetura AWS (ECS, RDS, Lambda). **Redução de ~60% nos custos mensais de AWS** (~US$ 5.000/mês → ~US$ 2.000/mês via FinOps e otimização arquitetural) e lançamento da plataforma Construtor de Cursos integrada ao WhatsApp.
+- **Desenvolvedor Full Stack & Integrações Mobile — LandApp (2025):** Entrega de painel operacional por criticidade ("Farol") e integrações em tempo real com PHP (Laravel), Node.js, React, React Native e Firebase.
+- **1º Lugar — Hackathon de Nefropatologia 4.0 / MediPredicta (Mar/2026):** Liderança técnica de plataforma de IA Aplicada à patologia digital conectando processamento de imagens, modelos em Python e serviços back-end.
+
+### Portfólio em Destaque — Trilha de Engenharia Kotlin (Júnior → Sênior)
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`kotlin-cli-ledger`](https://github.com/ggscavazza/kotlin-cli-ledger) | Júnior | Kotlin idiomático, Null Safety, `sealed interface`, JSON atômico | Kotlin JVM, `kotlinx.serialization`, JUnit 5, MockK, `ktlint` | ✅ Concluído |
+| 2 | [`kotlin-expense-api`](https://github.com/ggscavazza/kotlin-expense-api) | Pleno | API REST, JWT + refresh rotation, `@JvmInline value class`, RFC 7807, PWA | Spring Boot 3, Kotlin, PostgreSQL, Flyway, Testcontainers, React PWA | ✅ Concluído |
+| 3 | [`kotlin-async-market-aggregator`](https://github.com/ggscavazza/kotlin-async-market-aggregator) | Pleno | Concorrência estruturada, `Flow` / `StateFlow`, streaming SSE, PWA | Ktor 3, Coroutines, `kotlinx-coroutines-test`, React SSE PWA | ✅ Concluído |
+| 4 | [`kotlin-event-processor`](https://github.com/ggscavazza/kotlin-event-processor) | Sênior | Arquitetura Hexagonal, Transactional Outbox, Idempotência, DLQ, MDC | Kotlin, RabbitMQ, PostgreSQL, Testcontainers, Prometheus | ✅ Concluído |
+| 5 | [`kotlin-rag-assistant-gateway`](https://github.com/ggscavazza/kotlin-rag-assistant-gateway) | Sênior | IA Aplicada (RAG), chunking, SSE `Flow<String>`, rate limit, circuit breaker, Chat PWA | Kotlin, Ktor 3, `pgvector`, React Chat PWA | ✅ Concluído |
+
+---
+
+<div align="center">
+
+### GitHub Analytics
+
+![Gustavo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ggscavazza&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ggscavazza&layout=compact&theme=tokyonight&hide_border=true)
+
+**Contato / Contact:** [LinkedIn](https://www.linkedin.com/in/gustavo-gon%C3%A7alves-scavazza-11822541/) · [ggscavazza.java@gmail.com](mailto:ggscavazza.java@gmail.com) · [ggscavazza.php@gmail.com](mailto:ggscavazza.php@gmail.com) · +351 937 027 122
+
+</div>
