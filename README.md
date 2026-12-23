@@ -4,7 +4,7 @@
 
 **Co-Founder & CTO @ Fuxi Technology | Tech Lead & Senior Backend / Full Stack Engineer | Applied AI & Distributed Systems**
 
-📍 Quarteira, Portugal & São Paulo, Brazil · 🇵🇹🇧🇷 Dual Citizenship (Portuguese & Brazilian) · 🌍 Remote / Hybrid
+📍 Quarteira, Portugal & São Paulo, Brazil · 🇵🇹🇧🇷 Dual Citizenship (Portuguese & Brazilian) · 🌍 Remote / Hybrid / On-site (Presencial)
 
 [![English](https://img.shields.io/badge/Lang-English-blue?style=flat-square)](#english)
 [![Português](https://img.shields.io/badge/Idioma-Português-green?style=flat-square)](#português)
