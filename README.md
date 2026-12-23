@@ -51,6 +51,11 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 3 | [`ts-collab-whiteboard-pwa`](https://github.com/ggscavazza/ts-collab-whiteboard-pwa) | Mid-Level | Real-time multi-room Canvas whiteboard with stroke history | Express.js, WebSockets, TypeScript, Canvas PWA, Vitest | ✅ Completed |
 | 4 | [`ts-feature-flag-platform`](https://github.com/ggscavazza/ts-feature-flag-platform) | Senior | Deterministic SHA-256 feature flags, targeting rules, audit log | NestJS, Next.js 15 PWA, TypeScript, Vitest | ✅ Completed |
 
+### Go (Golang) Track
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Junior | Concurrent server log analyzer, 5xx spike & P95/P99 latency percentiles | Go, worker pool, channels, `go test -race` | ✅ Completed |
+
 ---
 
 ## <a id="português"></a>🇵🇹/🇧🇷 Português
@@ -80,6 +85,11 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 2 | [`ts-webhook-relay-hub`](https://github.com/ggscavazza/ts-webhook-relay-hub) | Pleno | Hub de entrega de webhooks HMAC-SHA256, retries exponenciais e replay | NestJS, TypeScript, RabbitMQ, Docker Compose, Vitest | ✅ Concluído |
 | 3 | [`ts-collab-whiteboard-pwa`](https://github.com/ggscavazza/ts-collab-whiteboard-pwa) | Pleno | Quadro colaborativo multi-salas em tempo real com histórico | Express.js, WebSockets, TypeScript, Canvas PWA, Vitest | ✅ Concluído |
 | 4 | [`ts-feature-flag-platform`](https://github.com/ggscavazza/ts-feature-flag-platform) | Sênior | Feature flags com rollout determinístico SHA-256, targeting e auditoria | NestJS, Next.js 15 PWA, TypeScript, Vitest | ✅ Concluído |
+
+### Trilha Go (Golang)
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Júnior | Analisador concorrente de logs, picos 5xx e latência P95/P99 | Go, worker pool, channels, `go test -race` | ✅ Concluído |
 
 ---
 
