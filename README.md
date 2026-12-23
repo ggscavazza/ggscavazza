@@ -59,6 +59,11 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 3 | [`go-uptime-canary`](https://github.com/ggscavazza/go-uptime-canary) | Mid-Level | Synthetic HTTP/TLS uptime monitor, TLS expiry & live SSE stream | Go, goroutines, SSE, PWA status page | ✅ Completed |
 | 4 | [`go-url-analytics-engine`](https://github.com/ggscavazza/go-url-analytics-engine) | Senior | High-throughput URL shortener, async buffered channels & batch flusher | Go, Base62, graceful shutdown, `go test -race` | ✅ Completed |
 
+### PHP Track (OO · Laravel · CodeIgniter · Symfony)
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Junior | Commercial invoice calculator (integer cents), tax engine & XSS-safe HTML/PDF | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Completed |
+
 ---
 
 ## <a id="português"></a>🇵🇹/🇧🇷 Português
@@ -96,6 +101,11 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 2 | [`go-rate-limiter-proxy`](https://github.com/ggscavazza/go-rate-limiter-proxy) | Pleno | Reverse Proxy com Token Bucket (`27.54 ns/op`) e headers `X-RateLimit-*` | Go `httputil`, Docker Compose, benchmarks | ✅ Concluído |
 | 3 | [`go-uptime-canary`](https://github.com/ggscavazza/go-uptime-canary) | Pleno | Monitor sintético HTTP/TLS com expiração TLS e stream SSE ao vivo | Go, goroutines, SSE, PWA status page | ✅ Concluído |
 | 4 | [`go-url-analytics-engine`](https://github.com/ggscavazza/go-url-analytics-engine) | Sênior | Encurtador de URLs de alta vazão com buffered channels e batch flusher | Go, Base62, graceful shutdown, `go test -race` | ✅ Concluído |
+
+### Trilha PHP (OO · Laravel · CodeIgniter · Symfony)
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`php-invoice-pdf-engine`](https://github.com/ggscavazza/php-invoice-pdf-engine) | Júnior | Cálculo de faturas em centavos, impostos e renderizador HTML/PDF seguro | PHP 8.2+, `readonly` VOs, PHPUnit | ✅ Concluído |
 
 ---
 
