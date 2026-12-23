@@ -68,6 +68,16 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 4 | [`php-inventory-ledger-erp`](https://github.com/ggscavazza/php-inventory-ledger-erp) | Senior | Multi-warehouse stock ledger with temporary reservations & oversell guard | Laravel 11, PHP 8.2+, PHPUnit | ✅ Completed |
 | 5 | [`php-contract-workflow-engine`](https://github.com/ggscavazza/php-contract-workflow-engine) | Senior | B2B contract approval state machine & immutable audit trail | Symfony 7, PHP Enums, Messenger, PHPUnit | ✅ Completed |
 
+### Python Track (Automation · ML · Django · Flask · PyTorch · Applied AI)
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`py-ocr-invoice-extractor`](https://github.com/ggscavazza/py-ocr-invoice-extractor) | Junior | OCR/regex invoice field extractor with strict validation | Python 3.12, `unittest`, GitHub Actions | ✅ Completed |
+| 2 | [`py-ml-churn-lab`](https://github.com/ggscavazza/py-ml-churn-lab) | Mid-Level | Interpretable customer churn scoring model & evaluation lab | Python 3.12, `unittest`, GitHub Actions | ✅ Completed |
+| 3 | [`py-asset-maintenance-django`](https://github.com/ggscavazza/py-asset-maintenance-django) | Mid-Level | Preventive asset maintenance scheduler & work-order transitions | Python 3.12, Django-ready domain, `unittest` | ✅ Completed |
+| 4 | [`py-geo-route-optimizer`](https://github.com/ggscavazza/py-geo-route-optimizer) | Mid-Level | Haversine distance/ETA matrix & nearest-neighbor route optimizer | Python 3.12, Flask 3 Blueprint, `unittest` | ✅ Completed |
+| 5 | [`py-defect-vision-pytorch`](https://github.com/ggscavazza/py-defect-vision-pytorch) | Senior | Surface defect 2D CNN, ONNX opset 17 export & CI fallback pipeline | Python 3.12, PyTorch, ONNX, `unittest` | ✅ Completed |
+| 6 | [`py-llm-eval-harness`](https://github.com/ggscavazza/py-llm-eval-harness) | Senior | Async golden-dataset LLM evaluator (recall, groundedness, cost, HTML) | Python 3.12, `asyncio`, `unittest` | ✅ Completed |
+
 ---
 
 ## <a id="português"></a>🇵🇹/🇧🇷 Português
@@ -114,6 +124,16 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 3 | [`php-helpdesk-sla-api`](https://github.com/ggscavazza/php-helpdesk-sla-api) | Pleno | Central de tickets com cálculo automático de SLA e escalonamento `L1`/`L2`/`L3` | CodeIgniter 4, PHP 8.2+, PHPUnit | ✅ Concluído |
 | 4 | [`php-inventory-ledger-erp`](https://github.com/ggscavazza/php-inventory-ledger-erp) | Sênior | Estoque multi-armazém com reservas temporárias e proteção anti-oversell | Laravel 11, PHP 8.2+, PHPUnit | ✅ Concluído |
 | 5 | [`php-contract-workflow-engine`](https://github.com/ggscavazza/php-contract-workflow-engine) | Sênior | Motor de aprovação de contratos B2B com máquina de estados e auditoria | Symfony 7, PHP Enums, Messenger, PHPUnit | ✅ Concluído |
+
+### Trilha Python (Automação · ML · Django · Flask · PyTorch · IA Aplicada)
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`py-ocr-invoice-extractor`](https://github.com/ggscavazza/py-ocr-invoice-extractor) | Júnior | Extrator OCR/regex de faturas com validação estrita | Python 3.12, `unittest`, GitHub Actions | ✅ Concluído |
+| 2 | [`py-ml-churn-lab`](https://github.com/ggscavazza/py-ml-churn-lab) | Pleno | Modelo interpretável de score de churn e laboratório de avaliação | Python 3.12, `unittest`, GitHub Actions | ✅ Concluído |
+| 3 | [`py-asset-maintenance-django`](https://github.com/ggscavazza/py-asset-maintenance-django) | Pleno | Agendador de manutenção preventiva e transições de ordens de serviço | Python 3.12, domínio Django, `unittest` | ✅ Concluído |
+| 4 | [`py-geo-route-optimizer`](https://github.com/ggscavazza/py-geo-route-optimizer) | Pleno | Matriz Haversine de distância/ETA e otimizador nearest-neighbor | Python 3.12, Flask 3 Blueprint, `unittest` | ✅ Concluído |
+| 5 | [`py-defect-vision-pytorch`](https://github.com/ggscavazza/py-defect-vision-pytorch) | Sênior | CNN 2D para defeitos de superfície, exportação ONNX e fallback CI | Python 3.12, PyTorch, ONNX, `unittest` | ✅ Concluído |
+| 6 | [`py-llm-eval-harness`](https://github.com/ggscavazza/py-llm-eval-harness) | Sênior | Avaliador assíncrono de LLMs (recall, groundedness, custo e HTML) | Python 3.12, `asyncio`, `unittest` | ✅ Concluído |
 
 ---
 
