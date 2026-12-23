@@ -78,6 +78,14 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | 5 | [`py-defect-vision-pytorch`](https://github.com/ggscavazza/py-defect-vision-pytorch) | Senior | Surface defect 2D CNN, ONNX opset 17 export & CI fallback pipeline | Python 3.12, PyTorch, ONNX, `unittest` | ✅ Completed |
 | 6 | [`py-llm-eval-harness`](https://github.com/ggscavazza/py-llm-eval-harness) | Senior | Async golden-dataset LLM evaluator (recall, groundedness, cost, HTML) | Python 3.12, `asyncio`, `unittest` | ✅ Completed |
 
+### Front-end & Mobile Track (React Native · Flutter · Next.js · Vue 3)
+| # | Project | Level | Focus & Architecture | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`rn-field-checklist-offline`](https://github.com/ggscavazza/rn-field-checklist-offline) | Mid-Level | Offline-first field inspection queue with idempotency keys & retries | React Native / Expo, TypeScript, `node --test` | ✅ Completed |
+| 2 | [`flutter-habit-pulse-app`](https://github.com/ggscavazza/flutter-habit-pulse-app) | Mid-Level | Offline habit streak tracker (current/longest streak & completion rate) | Flutter, Dart, `flutter_test` | ✅ Completed |
+| 3 | [`next-api-playground-pwa`](https://github.com/ggscavazza/next-api-playground-pwa) | Mid-Level | API request playground engine with CRLF sanitization & safe cURL | Next.js PWA, TypeScript, `node --test` | ✅ Completed |
+| 4 | [`vue-ops-kanban-pwa`](https://github.com/ggscavazza/vue-ops-kanban-pwa) | Mid-Level | Operational Kanban board store with WIP limits & lead-time metrics | Vue 3, Pinia, TypeScript, PWA, `node --test` | ✅ Completed |
+
 ---
 
 ## <a id="português"></a>🇵🇹/🇧🇷 Português
@@ -134,6 +142,14 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | 4 | [`py-geo-route-optimizer`](https://github.com/ggscavazza/py-geo-route-optimizer) | Pleno | Matriz Haversine de distância/ETA e otimizador nearest-neighbor | Python 3.12, Flask 3 Blueprint, `unittest` | ✅ Concluído |
 | 5 | [`py-defect-vision-pytorch`](https://github.com/ggscavazza/py-defect-vision-pytorch) | Sênior | CNN 2D para defeitos de superfície, exportação ONNX e fallback CI | Python 3.12, PyTorch, ONNX, `unittest` | ✅ Concluído |
 | 6 | [`py-llm-eval-harness`](https://github.com/ggscavazza/py-llm-eval-harness) | Sênior | Avaliador assíncrono de LLMs (recall, groundedness, custo e HTML) | Python 3.12, `asyncio`, `unittest` | ✅ Concluído |
+
+### Trilha Front-end & Mobile (React Native · Flutter · Next.js · Vue 3)
+| # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
+|---|---|---|---|---|---|
+| 1 | [`rn-field-checklist-offline`](https://github.com/ggscavazza/rn-field-checklist-offline) | Pleno | Fila offline-first de inspeções em campo com idempotência e retries | React Native / Expo, TypeScript, `node --test` | ✅ Concluído |
+| 2 | [`flutter-habit-pulse-app`](https://github.com/ggscavazza/flutter-habit-pulse-app) | Pleno | Rastreador offline de hábitos (streaks atual/máximo e taxa de conclusão) | Flutter, Dart, `flutter_test` | ✅ Concluído |
+| 3 | [`next-api-playground-pwa`](https://github.com/ggscavazza/next-api-playground-pwa) | Pleno | Motor de playground de APIs com sanitização CRLF e cURL seguro | Next.js PWA, TypeScript, `node --test` | ✅ Concluído |
+| 4 | [`vue-ops-kanban-pwa`](https://github.com/ggscavazza/vue-ops-kanban-pwa) | Pleno | Store de Kanban operacional com limites WIP e lead-time médio | Vue 3, Pinia, TypeScript, PWA, `node --test` | ✅ Concluído |
 
 ---
 
