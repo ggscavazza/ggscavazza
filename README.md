@@ -56,6 +56,7 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 |---|---|---|---|---|---|
 | 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Junior | Concurrent server log analyzer, 5xx spike & P95/P99 latency percentiles | Go, worker pool, channels, `go test -race` | ✅ Completed |
 | 2 | [`go-rate-limiter-proxy`](https://github.com/ggscavazza/go-rate-limiter-proxy) | Mid-Level | Reverse Proxy / API Gateway with Token Bucket (`27.54 ns/op`) & `X-RateLimit-*` | Go `httputil`, Docker Compose, benchmarks | ✅ Completed |
+| 3 | [`go-uptime-canary`](https://github.com/ggscavazza/go-uptime-canary) | Mid-Level | Synthetic HTTP/TLS uptime monitor, TLS expiry & live SSE stream | Go, goroutines, SSE, PWA status page | ✅ Completed |
 
 ---
 
@@ -92,6 +93,7 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 |---|---|---|---|---|---|
 | 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Júnior | Analisador concorrente de logs, picos 5xx e latência P95/P99 | Go, worker pool, channels, `go test -race` | ✅ Concluído |
 | 2 | [`go-rate-limiter-proxy`](https://github.com/ggscavazza/go-rate-limiter-proxy) | Pleno | Reverse Proxy com Token Bucket (`27.54 ns/op`) e headers `X-RateLimit-*` | Go `httputil`, Docker Compose, benchmarks | ✅ Concluído |
+| 3 | [`go-uptime-canary`](https://github.com/ggscavazza/go-uptime-canary) | Pleno | Monitor sintético HTTP/TLS com expiração TLS e stream SSE ao vivo | Go, goroutines, SSE, PWA status page | ✅ Concluído |
 
 ---
 
