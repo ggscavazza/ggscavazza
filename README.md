@@ -55,6 +55,7 @@ Software Architect, Tech Lead, and CTO with **6+ years of experience** designing
 | # | Project | Level | Focus & Architecture | Stack | Status |
 |---|---|---|---|---|---|
 | 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Junior | Concurrent server log analyzer, 5xx spike & P95/P99 latency percentiles | Go, worker pool, channels, `go test -race` | ✅ Completed |
+| 2 | [`go-rate-limiter-proxy`](https://github.com/ggscavazza/go-rate-limiter-proxy) | Mid-Level | Reverse Proxy / API Gateway with Token Bucket (`27.54 ns/op`) & `X-RateLimit-*` | Go `httputil`, Docker Compose, benchmarks | ✅ Completed |
 
 ---
 
@@ -90,6 +91,7 @@ Arquiteto de Software, Tech Lead e CTO com **mais de 6 anos de experiência** na
 | # | Projeto | Nível | Foco & Arquitetura | Stack | Status |
 |---|---|---|---|---|---|
 | 1 | [`go-log-sentinel-cli`](https://github.com/ggscavazza/go-log-sentinel-cli) | Júnior | Analisador concorrente de logs, picos 5xx e latência P95/P99 | Go, worker pool, channels, `go test -race` | ✅ Concluído |
+| 2 | [`go-rate-limiter-proxy`](https://github.com/ggscavazza/go-rate-limiter-proxy) | Pleno | Reverse Proxy com Token Bucket (`27.54 ns/op`) e headers `X-RateLimit-*` | Go `httputil`, Docker Compose, benchmarks | ✅ Concluído |
 
 ---
 
